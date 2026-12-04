@@ -54,7 +54,6 @@ Mandei tudo para o Nate num [pull request](https://github.com/nateherkai/claude-
 
 - **O arquivo da exportação era só uma lista de links.** O `manifest-....json` não tem as conversas. É dele que você tira o link do `conversations-000.zip`.
 - **Baixei tudo num zip só.** Veio um zip com vários zips dentro, e a skill não lê isso. Use o `conversations-000.zip` direto.
-- **Em vez das telas, apareceu um monte de código.** O Wrapped é um arquivo `claude-wrapped-2026.html`, salvo na pasta `claude-wrapped` dentro da sua pasta de usuário (no Windows, `C:\Users\seu-nome\claude-wrapped`). No fim, a skill abre esse arquivo no programa que o seu computador usa para `.html`. No meu era o VS Code, um editor de código, que mostra o arquivo por dentro em vez de mostrar as telas. Para ver as telas, abra a pasta, clique com o botão direito no arquivo, escolha **Abrir com** e depois **Google Chrome** (ou outro navegador). Também dá para arrastar o arquivo para uma janela do Chrome.
 - **Meu histórico começava em outubro.** Veja a seção abaixo.
 
 ## Para o Wrapped do ano que vem pegar o ano inteiro
