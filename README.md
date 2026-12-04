@@ -55,10 +55,19 @@ Mandei tudo para o Nate num [pull request](https://github.com/nateherkai/claude-
 - **O arquivo da exportação era só uma lista de links.** O `manifest-....json` não tem as conversas. É dele que você tira o link do `conversations-000.zip`.
 - **Baixei tudo num zip só.** Veio um zip com vários zips dentro, e a skill não lê isso. Use o `conversations-000.zip` direto.
 - **A página abria como código.** Ela tinha aberto no VS Code. Clique com o botão direito no `.html` e escolha **Abrir com > Chrome**.
-- **Meu histórico começava em outubro.** O Claude Code apaga sessões depois de 30 dias. Para o ano que vem, peça a ele: *"coloque cleanupPeriodDays 400 nas minhas configurações"*.
-- **A página não abria no iPhone.** Eu encolhia um quadro gigante de 1080×1920 para caber na tela, e o iPhone ficava sem memória. A solução foi desenhar o quadro já no tamanho da tela.
-- **O print saía pequeno, num canto.** O Safari (e o Chrome do iPhone, que usa o mesmo motor) ignorava a ampliação da imagem. Só deu para achar testando no celular de verdade.
-- **Meus números estavam errados.** A versão original só entendia inglês e jogava 40% do meu uso em "Everything else". Foi por isso que fiz esta versão: agora prompts em português contam.
+- **Meu histórico começava em outubro.** Veja a seção abaixo.
+
+## Para o Wrapped do ano que vem pegar o ano inteiro
+
+Por padrão, o Claude Code apaga as conversas com mais de 30 dias. Por isso o meu Wrapped de 2026 só pegou de outubro para cá: o resto do ano já tinha sido apagado.
+
+Dá para mandar ele guardar por mais tempo. Abra o Claude Code e peça:
+
+```
+coloque "cleanupPeriodDays": 400 no meu ~/.claude/settings.json
+```
+
+São 400 dias, um pouco mais de um ano, para o próximo Wrapped pegar de janeiro a dezembro com folga. Só vale daqui para a frente: o que já foi apagado não volta. Faça agora, e no fim do ano que vem a sua retrospectiva sai completa.
 
 ## O que dá para postar
 
@@ -69,3 +78,5 @@ Mandei tudo para o Nate num [pull request](https://github.com/nateherkai/claude-
 
 Criado por **[Nate Herk](https://github.com/nateherkai/claude-wrapped)**, apresentado pela AI Automation Society.
 Versão em português por **[Ana Júlia Bonfim](https://github.com/anajuliabonfim)**.
+
+Obrigada, Nate, por criar o Claude Wrapped e deixar o código aberto para a gente brincar. 💛
