@@ -77,5 +77,3 @@ São 400 dias, um pouco mais de um ano, para o próximo Wrapped pegar de janeiro
 
 Criado por **[Nate Herk](https://github.com/nateherkai/claude-wrapped)**, apresentado pela AI Automation Society.
 Versão em português por **[Ana Júlia Bonfim](https://github.com/anajuliabonfim)**.
-
-Thank you, Nate, for creating Claude Wrapped. I had a lot of fun making the Portuguese version! 💛
