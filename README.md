@@ -31,6 +31,8 @@ Troque pelo seu nome. O "feminino" ou "masculino" serve para a personalidade sai
 
 A página abre no navegador. Ligue o som e toque para avançar. No final, escolha uma cor e clique em **Salvar imagem**.
 
+Quer postar uma tela específica? Toque no botão de download no topo, ao lado de pausar. Ele salva a tela que você está vendo em 1080×1920, como um print, pronta para o story. No celular abre o menu de compartilhar.
+
 ## Usa mais o app do Claude?
 
 O Claude Code só enxerga o que você fez nele. Para incluir as conversas do claude.ai:
@@ -39,12 +41,23 @@ O Claude Code só enxerga o que você fez nele. Para incluir as conversas do cla
 2. Chega um e-mail com vários arquivos. Baixe só o **`conversations-000.zip`**. O link expira em 24 horas.
 3. Rode: `/claude-wrapped em português, use my export at ~/Downloads/conversations-000.zip`
 
+## O que eu mudei na versão original
+
+- **Tradução completa:** todas as telas, as 12 personalidades, datas, números e o card final. Também escolhe feminino ou masculino.
+- **Prompts em português contam:** gêneros e recibos só entendiam inglês. No meu histórico, "Everything else" caiu de 40% para 5%.
+- **Funciona no celular:** o slide agora é um quadro fixo de story (9:16) que se ajusta à tela. Antes, textos transbordavam no iPhone, e uma versão intermediária minha nem abria nele.
+- **Baixar cada tela:** o botão de download no topo de cada slide, como no Spotify Wrapped.
+
+Mandei tudo para o Nate num [pull request](https://github.com/nateherkai/claude-wrapped/pull/2).
+
 ## Onde eu travei (pra você não travar)
 
 - **O arquivo da exportação era só uma lista de links.** O `manifest-....json` não tem as conversas. É dele que você tira o link do `conversations-000.zip`.
 - **Baixei tudo num zip só.** Veio um zip com vários zips dentro, e a skill não lê isso. Use o `conversations-000.zip` direto.
 - **A página abria como código.** Ela tinha aberto no VS Code. Clique com o botão direito no `.html` e escolha **Abrir com > Chrome**.
 - **Meu histórico começava em outubro.** O Claude Code apaga sessões depois de 30 dias. Para o ano que vem, peça a ele: *"coloque cleanupPeriodDays 400 nas minhas configurações"*.
+- **A página não abria no iPhone.** Eu encolhia um quadro gigante de 1080×1920 para caber na tela, e o iPhone ficava sem memória. A solução foi desenhar o quadro já no tamanho da tela.
+- **O print saía pequeno, num canto.** O Safari (e o Chrome do iPhone, que usa o mesmo motor) ignorava a ampliação da imagem. Só deu para achar testando no celular de verdade.
 - **Meus números estavam errados.** A versão original só entendia inglês e jogava 40% do meu uso em "Everything else". Foi por isso que fiz esta versão: agora prompts em português contam.
 
 ## O que dá para postar
